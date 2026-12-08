@@ -1,0 +1,12 @@
+=== SV1 VISITOR EVIDENCE: samplefiles\sample_sv1.py ===
+[1] If      | line 2 (col 4) | branch condition | line: if age < 0:
+[2] Compare | line 2 (col 7) | ops=Lt | line: if age < 0:
+[3] Raise   | line 3 (col 8) | exc=ValueError('Độ tuổi nhập k hợp lệ') | line: raise ValueError("Độ tuổi nhập k hợp lệ")
+[4] Call    | line 3 (col 14) | func=ValueError | line: raise ValueError("Độ tuổi nhập k hợp lệ")
+[5] If      | line 4 (col 4) | branch condition | line: if age >= 18:
+[6] Compare | line 4 (col 7) | ops=GtE | line: if age >= 18:
+[7] Call    | line 5 (col 8) | func=print | line: print("Ok")
+[8] Call    | line 7 (col 9) | func=validate_age | line: result = validate_age(20)
+[9] Call    | line 8 (col 0) | func=print | line: print(result)
+
+Summary: {'If': 2, 'Compare': 2, 'Call': 4, 'Raise': 1}

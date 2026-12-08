@@ -1,0 +1,5042 @@
+{
+  "file_count": 11,
+  "total_evidences": 346,
+  "grand_summary": {
+    "If": 33,
+    "Compare": 32,
+    "Call": 274,
+    "Raise": 6
+  },
+  "grand_call_summary": {
+    "total_calls": 274,
+    "star_args_calls": 1,
+    "star_kwargs_calls": 0
+  },
+  "files": [
+    {
+      "source_file": "samplefiles\\sample_1.py",
+      "total_evidences": 5,
+      "summary": {
+        "If": 1,
+        "Compare": 1,
+        "Call": 3,
+        "Raise": 0
+      },
+      "call_summary": {
+        "total_calls": 3,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 4,
+          "col_offset": 9,
+          "evidence": "func=range, *args=False, **kwargs=False | line: for i in range(count): ## có for"
+        },
+        {
+          "node_type": "If",
+          "lineno": 5,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if i > 0 and math.isfinite(i):      # Có BoolOp ở and và Attribute ở math.isfinite"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 5,
+          "col_offset": 7,
+          "evidence": "ops=Gt | line: if i > 0 and math.isfinite(i):      # Có BoolOp ở and và Attribute ở math.isfinite"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 17,
+          "evidence": "func=math.isfinite, *args=False, **kwargs=False | line: if i > 0 and math.isfinite(i):      # Có BoolOp ở and và Attribute ở math.isfinite"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 0,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(math.pi)                          # Có Attrinbute ở math.pi"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "range",
+          "lineno": 4,
+          "col_offset": 9,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for i in range(count): ## có for"
+        },
+        {
+          "func_name": "math.isfinite",
+          "lineno": 5,
+          "col_offset": 17,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if i > 0 and math.isfinite(i):      # Có BoolOp ở and và Attribute ở math.isfinite"
+        },
+        {
+          "func_name": "print",
+          "lineno": 7,
+          "col_offset": 0,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(math.pi)                          # Có Attrinbute ở math.pi"
+        }
+      ]
+    },
+    {
+      "source_file": "samplefiles\\sample_2.py",
+      "total_evidences": 2,
+      "summary": {
+        "If": 0,
+        "Compare": 1,
+        "Call": 1,
+        "Raise": 0
+      },
+      "call_summary": {
+        "total_calls": 1,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Compare",
+          "lineno": 6,
+          "col_offset": 6,
+          "evidence": "ops=Gt | line: while n > 0 and ok:     ## có while, có BoolOp"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 9,
+          "evidence": "func=os.path.exists, *args=False, **kwargs=False | line: ok = os.path.exists(\".\")            # Attribute x 2"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "os.path.exists",
+          "lineno": 8,
+          "col_offset": 9,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ok = os.path.exists(\".\")            # Attribute x 2"
+        }
+      ]
+    },
+    {
+      "source_file": "samplefiles\\sample_3.py",
+      "total_evidences": 2,
+      "summary": {
+        "If": 0,
+        "Compare": 0,
+        "Call": 2,
+        "Raise": 0
+      },
+      "call_summary": {
+        "total_calls": 2,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 15,
+          "evidence": "func=len, *args=False, **kwargs=False | line: last_len = len(item.upper())        # Attribute , assign"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 19,
+          "evidence": "func=item.upper, *args=False, **kwargs=False | line: last_len = len(item.upper())        # Attribute , assign"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "len",
+          "lineno": 5,
+          "col_offset": 15,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "last_len = len(item.upper())        # Attribute , assign"
+        },
+        {
+          "func_name": "item.upper",
+          "lineno": 5,
+          "col_offset": 19,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "last_len = len(item.upper())        # Attribute , assign"
+        }
+      ]
+    },
+    {
+      "source_file": "samplefiles\\sample_sv1.py",
+      "total_evidences": 9,
+      "summary": {
+        "If": 2,
+        "Compare": 2,
+        "Call": 4,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 4,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "If",
+          "lineno": 2,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if age < 0:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 2,
+          "col_offset": 7,
+          "evidence": "ops=Lt | line: if age < 0:"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 3,
+          "col_offset": 8,
+          "evidence": "exc=ValueError('Độ tuổi nhập k hợp lệ') | line: raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 3,
+          "col_offset": 14,
+          "evidence": "func=ValueError, *args=False, **kwargs=False | line: raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 4,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if age >= 18:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 4,
+          "col_offset": 7,
+          "evidence": "ops=GtE | line: if age >= 18:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 8,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Ok\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 9,
+          "evidence": "func=validate_age, *args=False, **kwargs=False | line: result = validate_age(20)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 0,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(result)"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "ValueError",
+          "lineno": 3,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 5,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Ok\")"
+        },
+        {
+          "func_name": "validate_age",
+          "lineno": 7,
+          "col_offset": 9,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "result = validate_age(20)"
+        },
+        {
+          "func_name": "print",
+          "lineno": 8,
+          "col_offset": 0,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(result)"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex01_parse_and_dump.py",
+      "total_evidences": 18,
+      "summary": {
+        "If": 2,
+        "Compare": 2,
+        "Call": 13,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 13,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 18,
+          "evidence": "func=source_path.read_text, *args=False, **kwargs=False | line: source_text = source_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 11,
+          "evidence": "func=ast.parse, *args=False, **kwargs=False | line: tree = ast.parse(source_text, filename=str(source_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 43,
+          "evidence": "func=str, *args=False, **kwargs=False | line: tree = ast.parse(source_text, filename=str(source_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 9,
+          "col_offset": 11,
+          "evidence": "func=ast.dump, *args=False, **kwargs=False | line: return ast.dump(tree, indent=indent)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 13,
+          "col_offset": 34,
+          "evidence": "ops=Gt | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 13,
+          "col_offset": 34,
+          "evidence": "func=len, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 13,
+          "col_offset": 13,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 13,
+          "col_offset": 57,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 14,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if not target.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 14,
+          "col_offset": 11,
+          "evidence": "func=target.exists, *args=False, **kwargs=False | line: if not target.exists():"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 15,
+          "col_offset": 8,
+          "evidence": "exc=FileNotFoundError(f'Không tìm thấy file nguồn: {target}') | line: raise FileNotFoundError(f\"Không tìm thấy file nguồn: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 15,
+          "col_offset": 14,
+          "evidence": "func=FileNotFoundError, *args=False, **kwargs=False | line: raise FileNotFoundError(f\"Không tìm thấy file nguồn: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 18,
+          "evidence": "func=parse_and_dump, *args=False, **kwargs=False | line: dump_output = parse_and_dump(target)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 18,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"=== AST DUMP FOR: {target} ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 19,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(dump_output)"
+        },
+        {
+          "node_type": "If",
+          "lineno": 22,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 22,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 23,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "source_path.read_text",
+          "lineno": 7,
+          "col_offset": 18,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "source_text = source_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "func_name": "ast.parse",
+          "lineno": 8,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source_text, filename=str(source_path))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 8,
+          "col_offset": 43,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source_text, filename=str(source_path))"
+        },
+        {
+          "func_name": "ast.dump",
+          "lineno": 9,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return ast.dump(tree, indent=indent)"
+        },
+        {
+          "func_name": "len",
+          "lineno": 13,
+          "col_offset": 34,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 13,
+          "col_offset": 13,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 13,
+          "col_offset": 57,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"src/hello.py\")"
+        },
+        {
+          "func_name": "target.exists",
+          "lineno": 14,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if not target.exists():"
+        },
+        {
+          "func_name": "FileNotFoundError",
+          "lineno": 15,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise FileNotFoundError(f\"Không tìm thấy file nguồn: {target}\")"
+        },
+        {
+          "func_name": "parse_and_dump",
+          "lineno": 17,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "dump_output = parse_and_dump(target)"
+        },
+        {
+          "func_name": "print",
+          "lineno": 18,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"=== AST DUMP FOR: {target} ===\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 19,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(dump_output)"
+        },
+        {
+          "func_name": "main",
+          "lineno": 23,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex02_node_counter.py",
+      "total_evidences": 46,
+      "summary": {
+        "If": 3,
+        "Compare": 2,
+        "Call": 39,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 39,
+        "star_args_calls": 1,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 16,
+          "col_offset": 13,
+          "evidence": "func=file_path.read_text, *args=False, **kwargs=False | line: source = file_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 11,
+          "evidence": "func=ast.parse, *args=False, **kwargs=False | line: tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 38,
+          "evidence": "func=str, *args=False, **kwargs=False | line: tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 18,
+          "col_offset": 27,
+          "evidence": "func=Counter, *args=False, **kwargs=False | line: counts: Counter[str] = Counter({cls.__name__: 0 for cls in TARGET_NODES})"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 20,
+          "col_offset": 16,
+          "evidence": "func=ast.walk, *args=False, **kwargs=False | line: for node in ast.walk(tree):"
+        },
+        {
+          "node_type": "If",
+          "lineno": 21,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if isinstance(node, TARGET_NODES):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 21,
+          "col_offset": 11,
+          "evidence": "func=isinstance, *args=False, **kwargs=False | line: if isinstance(node, TARGET_NODES):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 22,
+          "col_offset": 19,
+          "evidence": "func=type, *args=False, **kwargs=False | line: counts[type(node).__name__] += 1"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 29,
+          "col_offset": 17,
+          "evidence": "func=list, *args=False, **kwargs=False | line: file_names = list(results.keys())"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 29,
+          "col_offset": 22,
+          "evidence": "func=results.keys, *args=False, **kwargs=False | line: file_names = list(results.keys())"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 8,
+          "evidence": "func=rows.append, *args=False, **kwargs=False | line: rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 29,
+          "evidence": "func=str, *args=False, **kwargs=False | line: rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 56,
+          "evidence": "func=str, *args=False, **kwargs=False | line: rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 60,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 38,
+          "col_offset": 8,
+          "evidence": "func=max, *args=True, **kwargs=False | line: max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "node_type": "StarArgsCall",
+          "lineno": 38,
+          "col_offset": 8,
+          "evidence": "func=max | *(len(r[i]) for r in rows) | line: max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 38,
+          "col_offset": 12,
+          "evidence": "func=len, *args=False, **kwargs=False | line: max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 38,
+          "col_offset": 31,
+          "evidence": "func=len, *args=False, **kwargs=False | line: max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 39,
+          "col_offset": 17,
+          "evidence": "func=range, *args=False, **kwargs=False | line: for i in range(len(headers))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 39,
+          "col_offset": 23,
+          "evidence": "func=len, *args=False, **kwargs=False | line: for i in range(len(headers))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 43,
+          "col_offset": 22,
+          "evidence": "func=' | '.join, *args=False, **kwargs=False | line: return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 43,
+          "col_offset": 33,
+          "evidence": "func=cells[i].ljust, *args=False, **kwargs=False | line: return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 43,
+          "col_offset": 68,
+          "evidence": "func=range, *args=False, **kwargs=False | line: return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 43,
+          "col_offset": 74,
+          "evidence": "func=len, *args=False, **kwargs=False | line: return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 45,
+          "col_offset": 18,
+          "evidence": "func='-+-'.join, *args=False, **kwargs=False | line: line = \"+-\" + \"-+-\".join(\"-\" * w for w in widths) + \"-+\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 46,
+          "col_offset": 17,
+          "evidence": "func=fmt, *args=False, **kwargs=False | line: out = [line, fmt(headers), line]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 48,
+          "col_offset": 8,
+          "evidence": "func=out.append, *args=False, **kwargs=False | line: out.append(fmt(r))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 48,
+          "col_offset": 19,
+          "evidence": "func=fmt, *args=False, **kwargs=False | line: out.append(fmt(r))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 49,
+          "col_offset": 4,
+          "evidence": "func=out.append, *args=False, **kwargs=False | line: out.append(line)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 50,
+          "col_offset": 11,
+          "evidence": "func='\\n'.join, *args=False, **kwargs=False | line: return \"\\n\".join(out)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 54,
+          "col_offset": 12,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: args = [Path(p) for p in sys.argv[1:]]"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 55,
+          "col_offset": 20,
+          "evidence": "ops=GtE | line: files = args if len(args) >= 3 else ["
+        },
+        {
+          "node_type": "Call",
+          "lineno": 55,
+          "col_offset": 20,
+          "evidence": "func=len, *args=False, **kwargs=False | line: files = args if len(args) >= 3 else ["
+        },
+        {
+          "node_type": "Call",
+          "lineno": 56,
+          "col_offset": 8,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: Path(\"samplefiles/sample_1.py\"),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 57,
+          "col_offset": 8,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: Path(\"samplefiles/sample_2.py\"),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 58,
+          "col_offset": 8,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: Path(\"samplefiles/sample_3.py\"),"
+        },
+        {
+          "node_type": "If",
+          "lineno": 63,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if not path.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 63,
+          "col_offset": 15,
+          "evidence": "func=path.exists, *args=False, **kwargs=False | line: if not path.exists():"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 64,
+          "col_offset": 12,
+          "evidence": "exc=FileNotFoundError(f'Không tìm thấy file: {path}') | line: raise FileNotFoundError(f\"Không tìm thấy file: {path}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 64,
+          "col_offset": 18,
+          "evidence": "func=FileNotFoundError, *args=False, **kwargs=False | line: raise FileNotFoundError(f\"Không tìm thấy file: {path}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 65,
+          "col_offset": 29,
+          "evidence": "func=count_nodes_in_file, *args=False, **kwargs=False | line: results[path.name] = count_nodes_in_file(path)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 67,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(render_table(results))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 67,
+          "col_offset": 10,
+          "evidence": "func=render_table, *args=False, **kwargs=False | line: print(render_table(results))"
+        },
+        {
+          "node_type": "If",
+          "lineno": 70,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 70,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 71,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "file_path.read_text",
+          "lineno": 16,
+          "col_offset": 13,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "source = file_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "func_name": "ast.parse",
+          "lineno": 17,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 17,
+          "col_offset": 38,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "func_name": "Counter",
+          "lineno": 18,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "counts: Counter[str] = Counter({cls.__name__: 0 for cls in TARGET_NODES})"
+        },
+        {
+          "func_name": "ast.walk",
+          "lineno": 20,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for node in ast.walk(tree):"
+        },
+        {
+          "func_name": "isinstance",
+          "lineno": 21,
+          "col_offset": 11,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if isinstance(node, TARGET_NODES):"
+        },
+        {
+          "func_name": "type",
+          "lineno": 22,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "counts[type(node).__name__] += 1"
+        },
+        {
+          "func_name": "list",
+          "lineno": 29,
+          "col_offset": 17,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "file_names = list(results.keys())"
+        },
+        {
+          "func_name": "results.keys",
+          "lineno": 29,
+          "col_offset": 22,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "file_names = list(results.keys())"
+        },
+        {
+          "func_name": "rows.append",
+          "lineno": 35,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "func_name": "str",
+          "lineno": 35,
+          "col_offset": 29,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "func_name": "str",
+          "lineno": 35,
+          "col_offset": 56,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 35,
+          "col_offset": 60,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rows.append([name, *(str(v) for v in per_file), str(sum(per_file))])"
+        },
+        {
+          "func_name": "max",
+          "lineno": 38,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": true,
+          "has_star_kwargs": false,
+          "snippet": "max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "func_name": "len",
+          "lineno": 38,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "func_name": "len",
+          "lineno": 38,
+          "col_offset": 31,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "max(len(headers[i]), *(len(r[i]) for r in rows))"
+        },
+        {
+          "func_name": "range",
+          "lineno": 39,
+          "col_offset": 17,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for i in range(len(headers))"
+        },
+        {
+          "func_name": "len",
+          "lineno": 39,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for i in range(len(headers))"
+        },
+        {
+          "func_name": "' | '.join",
+          "lineno": 43,
+          "col_offset": 22,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "func_name": "cells[i].ljust",
+          "lineno": 43,
+          "col_offset": 33,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "func_name": "range",
+          "lineno": 43,
+          "col_offset": 68,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "func_name": "len",
+          "lineno": 43,
+          "col_offset": 74,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return \"| \" + \" | \".join(cells[i].ljust(widths[i]) for i in range(len(cells))) + \" |\""
+        },
+        {
+          "func_name": "'-+-'.join",
+          "lineno": 45,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "line = \"+-\" + \"-+-\".join(\"-\" * w for w in widths) + \"-+\""
+        },
+        {
+          "func_name": "fmt",
+          "lineno": 46,
+          "col_offset": 17,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "out = [line, fmt(headers), line]"
+        },
+        {
+          "func_name": "out.append",
+          "lineno": 48,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "out.append(fmt(r))"
+        },
+        {
+          "func_name": "fmt",
+          "lineno": 48,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "out.append(fmt(r))"
+        },
+        {
+          "func_name": "out.append",
+          "lineno": 49,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "out.append(line)"
+        },
+        {
+          "func_name": "'\\n'.join",
+          "lineno": 50,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return \"\\n\".join(out)"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 54,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "args = [Path(p) for p in sys.argv[1:]]"
+        },
+        {
+          "func_name": "len",
+          "lineno": 55,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "files = args if len(args) >= 3 else ["
+        },
+        {
+          "func_name": "Path",
+          "lineno": 56,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "Path(\"samplefiles/sample_1.py\"),"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 57,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "Path(\"samplefiles/sample_2.py\"),"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 58,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "Path(\"samplefiles/sample_3.py\"),"
+        },
+        {
+          "func_name": "path.exists",
+          "lineno": 63,
+          "col_offset": 15,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if not path.exists():"
+        },
+        {
+          "func_name": "FileNotFoundError",
+          "lineno": 64,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise FileNotFoundError(f\"Không tìm thấy file: {path}\")"
+        },
+        {
+          "func_name": "count_nodes_in_file",
+          "lineno": 65,
+          "col_offset": 29,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "results[path.name] = count_nodes_in_file(path)"
+        },
+        {
+          "func_name": "print",
+          "lineno": 67,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(render_table(results))"
+        },
+        {
+          "func_name": "render_table",
+          "lineno": 67,
+          "col_offset": 10,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(render_table(results))"
+        },
+        {
+          "func_name": "main",
+          "lineno": 71,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex03_sv1_visitor.py",
+      "total_evidences": 87,
+      "summary": {
+        "If": 7,
+        "Compare": 11,
+        "Call": 68,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 68,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 32,
+          "col_offset": 21,
+          "evidence": "func=source.splitlines, *args=False, **kwargs=False | line: self.lines = source.splitlines()"
+        },
+        {
+          "node_type": "If",
+          "lineno": 37,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if 1 <= lineno <= len(self.lines):"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 37,
+          "col_offset": 11,
+          "evidence": "ops=LtE,LtE | line: if 1 <= lineno <= len(self.lines):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 37,
+          "col_offset": 26,
+          "evidence": "func=len, *args=False, **kwargs=False | line: if 1 <= lineno <= len(self.lines):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 38,
+          "col_offset": 19,
+          "evidence": "func=self.lines[lineno - 1].strip, *args=False, **kwargs=False | line: return self.lines[lineno - 1].strip()"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 42,
+          "col_offset": 17,
+          "evidence": "func=getattr, *args=False, **kwargs=False | line: lineno = getattr(node, \"lineno\", 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 43,
+          "col_offset": 21,
+          "evidence": "func=getattr, *args=False, **kwargs=False | line: col_offset = getattr(node, \"col_offset\", 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 44,
+          "col_offset": 18,
+          "evidence": "func=self._line_snippet, *args=False, **kwargs=False | line: snippet = self._line_snippet(lineno)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 46,
+          "col_offset": 8,
+          "evidence": "func=self.evidences.append, *args=False, **kwargs=False | line: self.evidences.append("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 47,
+          "col_offset": 12,
+          "evidence": "func=EvidenceItem, *args=False, **kwargs=False | line: EvidenceItem("
+        },
+        {
+          "node_type": "If",
+          "lineno": 56,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if node.args.vararg is not None:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 56,
+          "col_offset": 11,
+          "evidence": "ops=IsNot | line: if node.args.vararg is not None:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 58,
+          "col_offset": 12,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record("
+        },
+        {
+          "node_type": "If",
+          "lineno": 63,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if node.args.kwarg is not None:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 63,
+          "col_offset": 11,
+          "evidence": "ops=IsNot | line: if node.args.kwarg is not None:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 65,
+          "col_offset": 12,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 70,
+          "col_offset": 8,
+          "evidence": "func=self.generic_visit, *args=False, **kwargs=False | line: self.generic_visit(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 73,
+          "col_offset": 8,
+          "evidence": "func=self._inspect_func_def, *args=False, **kwargs=False | line: self._inspect_func_def(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 76,
+          "col_offset": 8,
+          "evidence": "func=self._inspect_func_def, *args=False, **kwargs=False | line: self._inspect_func_def(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 79,
+          "col_offset": 8,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record(node, \"If\", \"branch condition\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 80,
+          "col_offset": 8,
+          "evidence": "func=self.generic_visit, *args=False, **kwargs=False | line: self.generic_visit(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 83,
+          "col_offset": 15,
+          "evidence": "func=type, *args=False, **kwargs=False | line: ops = [type(op).__name__ for op in node.ops]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 84,
+          "col_offset": 8,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record(node, \"Compare\", f\"ops={','.join(ops)}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 84,
+          "col_offset": 45,
+          "evidence": "func=','.join, *args=False, **kwargs=False | line: self._record(node, \"Compare\", f\"ops={','.join(ops)}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 85,
+          "col_offset": 8,
+          "evidence": "func=self.generic_visit, *args=False, **kwargs=False | line: self.generic_visit(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 88,
+          "col_offset": 20,
+          "evidence": "func=ast.unparse, *args=False, **kwargs=False | line: func_name = ast.unparse(node.func)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 89,
+          "col_offset": 27,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: positional_count = sum(1 for a in node.args if not isinstance(a, ast.Starred))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 89,
+          "col_offset": 59,
+          "evidence": "func=isinstance, *args=False, **kwargs=False | line: positional_count = sum(1 for a in node.args if not isinstance(a, ast.Starred))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 90,
+          "col_offset": 45,
+          "evidence": "func=isinstance, *args=False, **kwargs=False | line: star_args = [a for a in node.args if isinstance(a, ast.Starred)]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 91,
+          "col_offset": 24,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: keyword_count = sum(1 for kw in node.keywords if kw.arg is not None)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 91,
+          "col_offset": 57,
+          "evidence": "ops=IsNot | line: keyword_count = sum(1 for kw in node.keywords if kw.arg is not None)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 92,
+          "col_offset": 53,
+          "evidence": "ops=Is | line: star_kwargs = [kw for kw in node.keywords if kw.arg is None]"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 94,
+          "col_offset": 24,
+          "evidence": "ops=Gt | line: has_star_args = len(star_args) > 0"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 94,
+          "col_offset": 24,
+          "evidence": "func=len, *args=False, **kwargs=False | line: has_star_args = len(star_args) > 0"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 95,
+          "col_offset": 26,
+          "evidence": "ops=Gt | line: has_star_kwargs = len(star_kwargs) > 0"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 95,
+          "col_offset": 26,
+          "evidence": "func=len, *args=False, **kwargs=False | line: has_star_kwargs = len(star_kwargs) > 0"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 97,
+          "col_offset": 8,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record("
+        },
+        {
+          "node_type": "If",
+          "lineno": 103,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if has_star_args:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 104,
+          "col_offset": 28,
+          "evidence": "func=', '.join, *args=False, **kwargs=False | line: starred_exprs = \", \".join(f\"*{ast.unparse(a.value)}\" for a in star_args)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 104,
+          "col_offset": 42,
+          "evidence": "func=ast.unparse, *args=False, **kwargs=False | line: starred_exprs = \", \".join(f\"*{ast.unparse(a.value)}\" for a in star_args)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 105,
+          "col_offset": 12,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record("
+        },
+        {
+          "node_type": "If",
+          "lineno": 111,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if has_star_kwargs:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 112,
+          "col_offset": 23,
+          "evidence": "func=', '.join, *args=False, **kwargs=False | line: kw_exprs = \", \".join("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 113,
+          "col_offset": 21,
+          "evidence": "func=ast.unparse, *args=False, **kwargs=False | line: f\"**{ast.unparse(kw.value)}\" for kw in star_kwargs if kw.value is not None"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 113,
+          "col_offset": 70,
+          "evidence": "ops=IsNot | line: f\"**{ast.unparse(kw.value)}\" for kw in star_kwargs if kw.value is not None"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 115,
+          "col_offset": 12,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 121,
+          "col_offset": 8,
+          "evidence": "func=self.call_inventory.append, *args=False, **kwargs=False | line: self.call_inventory.append("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 122,
+          "col_offset": 12,
+          "evidence": "func=CallEntry, *args=False, **kwargs=False | line: CallEntry("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 124,
+          "col_offset": 23,
+          "evidence": "func=getattr, *args=False, **kwargs=False | line: lineno=getattr(node, \"lineno\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 125,
+          "col_offset": 27,
+          "evidence": "func=getattr, *args=False, **kwargs=False | line: col_offset=getattr(node, \"col_offset\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 130,
+          "col_offset": 24,
+          "evidence": "func=self._line_snippet, *args=False, **kwargs=False | line: snippet=self._line_snippet(getattr(node, \"lineno\", 0)),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 130,
+          "col_offset": 43,
+          "evidence": "func=getattr, *args=False, **kwargs=False | line: snippet=self._line_snippet(getattr(node, \"lineno\", 0)),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 133,
+          "col_offset": 8,
+          "evidence": "func=self.generic_visit, *args=False, **kwargs=False | line: self.generic_visit(node)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 136,
+          "col_offset": 44,
+          "evidence": "ops=IsNot | line: exc_name = ast.unparse(node.exc) if node.exc is not None else \"<bare raise>\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 136,
+          "col_offset": 19,
+          "evidence": "func=ast.unparse, *args=False, **kwargs=False | line: exc_name = ast.unparse(node.exc) if node.exc is not None else \"<bare raise>\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 137,
+          "col_offset": 8,
+          "evidence": "func=self._record, *args=False, **kwargs=False | line: self._record(node, \"Raise\", f\"exc={exc_name}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 138,
+          "col_offset": 8,
+          "evidence": "func=self.generic_visit, *args=False, **kwargs=False | line: self.generic_visit(node)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 142,
+          "col_offset": 13,
+          "evidence": "func=file_path.read_text, *args=False, **kwargs=False | line: source = file_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 143,
+          "col_offset": 11,
+          "evidence": "func=ast.parse, *args=False, **kwargs=False | line: tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 143,
+          "col_offset": 38,
+          "evidence": "func=str, *args=False, **kwargs=False | line: tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 144,
+          "col_offset": 14,
+          "evidence": "func=SV1NodeVisitor, *args=False, **kwargs=False | line: visitor = SV1NodeVisitor(source)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 145,
+          "col_offset": 4,
+          "evidence": "func=visitor.visit, *args=False, **kwargs=False | line: visitor.visit(tree)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 150,
+          "col_offset": 34,
+          "evidence": "ops=Gt | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 150,
+          "col_offset": 34,
+          "evidence": "func=len, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 150,
+          "col_offset": 13,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 150,
+          "col_offset": 57,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 151,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if not target.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 151,
+          "col_offset": 11,
+          "evidence": "func=target.exists, *args=False, **kwargs=False | line: if not target.exists():"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 152,
+          "col_offset": 8,
+          "evidence": "exc=FileNotFoundError(f'Không tìm thấy file: {target}') | line: raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 152,
+          "col_offset": 14,
+          "evidence": "func=FileNotFoundError, *args=False, **kwargs=False | line: raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 154,
+          "col_offset": 32,
+          "evidence": "func=analyze_file, *args=False, **kwargs=False | line: evidences, call_inventory = analyze_file(target)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 157,
+          "col_offset": 21,
+          "evidence": "func=enumerate, *args=False, **kwargs=False | line: for idx, item in enumerate(evidences, start=1):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 158,
+          "col_offset": 8,
+          "evidence": "func=output_lines.append, *args=False, **kwargs=False | line: output_lines.append("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 162,
+          "col_offset": 4,
+          "evidence": "func=output_lines.append, *args=False, **kwargs=False | line: output_lines.append(\"\\n=== CALL INVENTORY ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 163,
+          "col_offset": 22,
+          "evidence": "func=enumerate, *args=False, **kwargs=False | line: for idx, entry in enumerate(call_inventory, start=1):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 164,
+          "col_offset": 8,
+          "evidence": "func=output_lines.append, *args=False, **kwargs=False | line: output_lines.append("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 170,
+          "col_offset": 18,
+          "evidence": "func='\\n'.join, *args=False, **kwargs=False | line: output_text = \"\\n\".join(output_lines)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 171,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(output_text)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 173,
+          "col_offset": 14,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: log_dir = Path(\"logs\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 174,
+          "col_offset": 4,
+          "evidence": "func=log_dir.mkdir, *args=False, **kwargs=False | line: log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 175,
+          "col_offset": 4,
+          "evidence": "func=(log_dir / 'ex03_sv1.log').write_text, *args=False, **kwargs=False | line: (log_dir / \"ex03_sv1.log\").write_text(output_text, encoding=\"utf-8\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 178,
+          "col_offset": 4,
+          "evidence": "func=inv_path.write_text, *args=False, **kwargs=False | line: inv_path.write_text("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 179,
+          "col_offset": 8,
+          "evidence": "func=json.dumps, *args=False, **kwargs=False | line: json.dumps([asdict(c) for c in call_inventory], indent=2, ensure_ascii=False),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 179,
+          "col_offset": 20,
+          "evidence": "func=asdict, *args=False, **kwargs=False | line: json.dumps([asdict(c) for c in call_inventory], indent=2, ensure_ascii=False),"
+        },
+        {
+          "node_type": "If",
+          "lineno": 184,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 184,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 185,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "source.splitlines",
+          "lineno": 32,
+          "col_offset": 21,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.lines = source.splitlines()"
+        },
+        {
+          "func_name": "len",
+          "lineno": 37,
+          "col_offset": 26,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if 1 <= lineno <= len(self.lines):"
+        },
+        {
+          "func_name": "self.lines[lineno - 1].strip",
+          "lineno": 38,
+          "col_offset": 19,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return self.lines[lineno - 1].strip()"
+        },
+        {
+          "func_name": "getattr",
+          "lineno": 42,
+          "col_offset": 17,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "lineno = getattr(node, \"lineno\", 0)"
+        },
+        {
+          "func_name": "getattr",
+          "lineno": 43,
+          "col_offset": 21,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "col_offset = getattr(node, \"col_offset\", 0)"
+        },
+        {
+          "func_name": "self._line_snippet",
+          "lineno": 44,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "snippet = self._line_snippet(lineno)"
+        },
+        {
+          "func_name": "self.evidences.append",
+          "lineno": 46,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.evidences.append("
+        },
+        {
+          "func_name": "EvidenceItem",
+          "lineno": 47,
+          "col_offset": 12,
+          "positional_count": 0,
+          "keyword_count": 4,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "EvidenceItem("
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 58,
+          "col_offset": 12,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record("
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 65,
+          "col_offset": 12,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record("
+        },
+        {
+          "func_name": "self.generic_visit",
+          "lineno": 70,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.generic_visit(node)"
+        },
+        {
+          "func_name": "self._inspect_func_def",
+          "lineno": 73,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._inspect_func_def(node)"
+        },
+        {
+          "func_name": "self._inspect_func_def",
+          "lineno": 76,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._inspect_func_def(node)"
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 79,
+          "col_offset": 8,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record(node, \"If\", \"branch condition\")"
+        },
+        {
+          "func_name": "self.generic_visit",
+          "lineno": 80,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.generic_visit(node)"
+        },
+        {
+          "func_name": "type",
+          "lineno": 83,
+          "col_offset": 15,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ops = [type(op).__name__ for op in node.ops]"
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 84,
+          "col_offset": 8,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record(node, \"Compare\", f\"ops={','.join(ops)}\")"
+        },
+        {
+          "func_name": "','.join",
+          "lineno": 84,
+          "col_offset": 45,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record(node, \"Compare\", f\"ops={','.join(ops)}\")"
+        },
+        {
+          "func_name": "self.generic_visit",
+          "lineno": 85,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.generic_visit(node)"
+        },
+        {
+          "func_name": "ast.unparse",
+          "lineno": 88,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "func_name = ast.unparse(node.func)"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 89,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "positional_count = sum(1 for a in node.args if not isinstance(a, ast.Starred))"
+        },
+        {
+          "func_name": "isinstance",
+          "lineno": 89,
+          "col_offset": 59,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "positional_count = sum(1 for a in node.args if not isinstance(a, ast.Starred))"
+        },
+        {
+          "func_name": "isinstance",
+          "lineno": 90,
+          "col_offset": 45,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "star_args = [a for a in node.args if isinstance(a, ast.Starred)]"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 91,
+          "col_offset": 24,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "keyword_count = sum(1 for kw in node.keywords if kw.arg is not None)"
+        },
+        {
+          "func_name": "len",
+          "lineno": 94,
+          "col_offset": 24,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "has_star_args = len(star_args) > 0"
+        },
+        {
+          "func_name": "len",
+          "lineno": 95,
+          "col_offset": 26,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "has_star_kwargs = len(star_kwargs) > 0"
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 97,
+          "col_offset": 8,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record("
+        },
+        {
+          "func_name": "', '.join",
+          "lineno": 104,
+          "col_offset": 28,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "starred_exprs = \", \".join(f\"*{ast.unparse(a.value)}\" for a in star_args)"
+        },
+        {
+          "func_name": "ast.unparse",
+          "lineno": 104,
+          "col_offset": 42,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "starred_exprs = \", \".join(f\"*{ast.unparse(a.value)}\" for a in star_args)"
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 105,
+          "col_offset": 12,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record("
+        },
+        {
+          "func_name": "', '.join",
+          "lineno": 112,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "kw_exprs = \", \".join("
+        },
+        {
+          "func_name": "ast.unparse",
+          "lineno": 113,
+          "col_offset": 21,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"**{ast.unparse(kw.value)}\" for kw in star_kwargs if kw.value is not None"
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 115,
+          "col_offset": 12,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record("
+        },
+        {
+          "func_name": "self.call_inventory.append",
+          "lineno": 121,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.call_inventory.append("
+        },
+        {
+          "func_name": "CallEntry",
+          "lineno": 122,
+          "col_offset": 12,
+          "positional_count": 0,
+          "keyword_count": 8,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "CallEntry("
+        },
+        {
+          "func_name": "getattr",
+          "lineno": 124,
+          "col_offset": 23,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "lineno=getattr(node, \"lineno\", 0),"
+        },
+        {
+          "func_name": "getattr",
+          "lineno": 125,
+          "col_offset": 27,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "col_offset=getattr(node, \"col_offset\", 0),"
+        },
+        {
+          "func_name": "self._line_snippet",
+          "lineno": 130,
+          "col_offset": 24,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "snippet=self._line_snippet(getattr(node, \"lineno\", 0)),"
+        },
+        {
+          "func_name": "getattr",
+          "lineno": 130,
+          "col_offset": 43,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "snippet=self._line_snippet(getattr(node, \"lineno\", 0)),"
+        },
+        {
+          "func_name": "self.generic_visit",
+          "lineno": 133,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.generic_visit(node)"
+        },
+        {
+          "func_name": "ast.unparse",
+          "lineno": 136,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "exc_name = ast.unparse(node.exc) if node.exc is not None else \"<bare raise>\""
+        },
+        {
+          "func_name": "self._record",
+          "lineno": 137,
+          "col_offset": 8,
+          "positional_count": 3,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self._record(node, \"Raise\", f\"exc={exc_name}\")"
+        },
+        {
+          "func_name": "self.generic_visit",
+          "lineno": 138,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "self.generic_visit(node)"
+        },
+        {
+          "func_name": "file_path.read_text",
+          "lineno": 142,
+          "col_offset": 13,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "source = file_path.read_text(encoding=\"utf-8\")"
+        },
+        {
+          "func_name": "ast.parse",
+          "lineno": 143,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 143,
+          "col_offset": 38,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "tree = ast.parse(source, filename=str(file_path))"
+        },
+        {
+          "func_name": "SV1NodeVisitor",
+          "lineno": 144,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "visitor = SV1NodeVisitor(source)"
+        },
+        {
+          "func_name": "visitor.visit",
+          "lineno": 145,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "visitor.visit(tree)"
+        },
+        {
+          "func_name": "len",
+          "lineno": 150,
+          "col_offset": 34,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 150,
+          "col_offset": 13,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 150,
+          "col_offset": 57,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "target.exists",
+          "lineno": 151,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if not target.exists():"
+        },
+        {
+          "func_name": "FileNotFoundError",
+          "lineno": 152,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "func_name": "analyze_file",
+          "lineno": 154,
+          "col_offset": 32,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "evidences, call_inventory = analyze_file(target)"
+        },
+        {
+          "func_name": "enumerate",
+          "lineno": 157,
+          "col_offset": 21,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for idx, item in enumerate(evidences, start=1):"
+        },
+        {
+          "func_name": "output_lines.append",
+          "lineno": 158,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "output_lines.append("
+        },
+        {
+          "func_name": "output_lines.append",
+          "lineno": 162,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "output_lines.append(\"\\n=== CALL INVENTORY ===\")"
+        },
+        {
+          "func_name": "enumerate",
+          "lineno": 163,
+          "col_offset": 22,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for idx, entry in enumerate(call_inventory, start=1):"
+        },
+        {
+          "func_name": "output_lines.append",
+          "lineno": 164,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "output_lines.append("
+        },
+        {
+          "func_name": "'\\n'.join",
+          "lineno": 170,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "output_text = \"\\n\".join(output_lines)"
+        },
+        {
+          "func_name": "print",
+          "lineno": 171,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(output_text)"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 173,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir = Path(\"logs\")"
+        },
+        {
+          "func_name": "log_dir.mkdir",
+          "lineno": 174,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "func_name": "(log_dir / 'ex03_sv1.log').write_text",
+          "lineno": 175,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "(log_dir / \"ex03_sv1.log\").write_text(output_text, encoding=\"utf-8\")"
+        },
+        {
+          "func_name": "inv_path.write_text",
+          "lineno": 178,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "inv_path.write_text("
+        },
+        {
+          "func_name": "json.dumps",
+          "lineno": 179,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 2,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "json.dumps([asdict(c) for c in call_inventory], indent=2, ensure_ascii=False),"
+        },
+        {
+          "func_name": "asdict",
+          "lineno": 179,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "json.dumps([asdict(c) for c in call_inventory], indent=2, ensure_ascii=False),"
+        },
+        {
+          "func_name": "main",
+          "lineno": 185,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex04_sv1_report.py",
+      "total_evidences": 38,
+      "summary": {
+        "If": 3,
+        "Compare": 4,
+        "Call": 30,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 30,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 6,
+          "col_offset": 11,
+          "evidence": "func=Path(__file__).resolve, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 6,
+          "col_offset": 11,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "If",
+          "lineno": 7,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 7,
+          "col_offset": 3,
+          "evidence": "ops=NotIn | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 3,
+          "evidence": "func=str, *args=False, **kwargs=False | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 4,
+          "evidence": "func=sys.path.insert, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 23,
+          "evidence": "func=str, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 14,
+          "col_offset": 28,
+          "evidence": "func=analyze_file, *args=False, **kwargs=False | line: items, call_inventory = analyze_file(file_path)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 16,
+          "col_offset": 19,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: node_type: sum(1 for item in items if item.node_type == node_type)"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 16,
+          "col_offset": 46,
+          "evidence": "ops=Eq | line: node_type: sum(1 for item in items if item.node_type == node_type)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 20,
+          "col_offset": 23,
+          "evidence": "func=len, *args=False, **kwargs=False | line: \"total_calls\": len(call_inventory),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 21,
+          "col_offset": 27,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: \"star_args_calls\": sum(1 for c in call_inventory if c.has_star_args),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 22,
+          "col_offset": 29,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: \"star_kwargs_calls\": sum(1 for c in call_inventory if c.has_star_kwargs),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 25,
+          "col_offset": 23,
+          "evidence": "func=str, *args=False, **kwargs=False | line: \"source_file\": str(file_path),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 26,
+          "col_offset": 27,
+          "evidence": "func=len, *args=False, **kwargs=False | line: \"total_evidences\": len(items),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 29,
+          "col_offset": 22,
+          "evidence": "func=asdict, *args=False, **kwargs=False | line: \"evidences\": [asdict(item) for item in items],"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 30,
+          "col_offset": 27,
+          "evidence": "func=asdict, *args=False, **kwargs=False | line: \"call_inventory\": [asdict(c) for c in call_inventory],"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 35,
+          "col_offset": 34,
+          "evidence": "ops=Gt | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 34,
+          "evidence": "func=len, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 13,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 57,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 36,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if not target.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 36,
+          "col_offset": 11,
+          "evidence": "func=target.exists, *args=False, **kwargs=False | line: if not target.exists():"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 37,
+          "col_offset": 8,
+          "evidence": "exc=FileNotFoundError(f'Không tìm thấy file: {target}') | line: raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 37,
+          "col_offset": 14,
+          "evidence": "func=FileNotFoundError, *args=False, **kwargs=False | line: raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 39,
+          "col_offset": 13,
+          "evidence": "func=build_report, *args=False, **kwargs=False | line: report = build_report(target)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 41,
+          "col_offset": 14,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: log_dir = Path(\"logs\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 42,
+          "col_offset": 4,
+          "evidence": "func=log_dir.mkdir, *args=False, **kwargs=False | line: log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 44,
+          "col_offset": 4,
+          "evidence": "func=json_path.write_text, *args=False, **kwargs=False | line: json_path.write_text("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 45,
+          "col_offset": 8,
+          "evidence": "func=json.dumps, *args=False, **kwargs=False | line: json.dumps(report, indent=2, ensure_ascii=False),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 49,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"=== SV1 REPORT: {report['source_file']} ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 50,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Summary:\", report[\"summary\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 51,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Call summary:\", report[\"call_summary\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 52,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Total evidences:\", report[\"total_evidences\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 53,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Saved JSON to:\", json_path)"
+        },
+        {
+          "node_type": "If",
+          "lineno": 56,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 56,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 57,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "Path(__file__).resolve",
+          "lineno": 6,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 6,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "str",
+          "lineno": 7,
+          "col_offset": 3,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "func_name": "sys.path.insert",
+          "lineno": 8,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 8,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "analyze_file",
+          "lineno": 14,
+          "col_offset": 28,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "items, call_inventory = analyze_file(file_path)"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 16,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "node_type: sum(1 for item in items if item.node_type == node_type)"
+        },
+        {
+          "func_name": "len",
+          "lineno": 20,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"total_calls\": len(call_inventory),"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 21,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"star_args_calls\": sum(1 for c in call_inventory if c.has_star_args),"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 22,
+          "col_offset": 29,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"star_kwargs_calls\": sum(1 for c in call_inventory if c.has_star_kwargs),"
+        },
+        {
+          "func_name": "str",
+          "lineno": 25,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"source_file\": str(file_path),"
+        },
+        {
+          "func_name": "len",
+          "lineno": 26,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"total_evidences\": len(items),"
+        },
+        {
+          "func_name": "asdict",
+          "lineno": 29,
+          "col_offset": 22,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"evidences\": [asdict(item) for item in items],"
+        },
+        {
+          "func_name": "asdict",
+          "lineno": 30,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"call_inventory\": [asdict(c) for c in call_inventory],"
+        },
+        {
+          "func_name": "len",
+          "lineno": 35,
+          "col_offset": 34,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 35,
+          "col_offset": 13,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 35,
+          "col_offset": 57,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(\"samplefiles/sample_sv1.py\")"
+        },
+        {
+          "func_name": "target.exists",
+          "lineno": 36,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if not target.exists():"
+        },
+        {
+          "func_name": "FileNotFoundError",
+          "lineno": 37,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise FileNotFoundError(f\"Không tìm thấy file: {target}\")"
+        },
+        {
+          "func_name": "build_report",
+          "lineno": 39,
+          "col_offset": 13,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "report = build_report(target)"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 41,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir = Path(\"logs\")"
+        },
+        {
+          "func_name": "log_dir.mkdir",
+          "lineno": 42,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "func_name": "json_path.write_text",
+          "lineno": 44,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "json_path.write_text("
+        },
+        {
+          "func_name": "json.dumps",
+          "lineno": 45,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 2,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "json.dumps(report, indent=2, ensure_ascii=False),"
+        },
+        {
+          "func_name": "print",
+          "lineno": 49,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"=== SV1 REPORT: {report['source_file']} ===\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 50,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Summary:\", report[\"summary\"])"
+        },
+        {
+          "func_name": "print",
+          "lineno": 51,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Call summary:\", report[\"call_summary\"])"
+        },
+        {
+          "func_name": "print",
+          "lineno": 52,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Total evidences:\", report[\"total_evidences\"])"
+        },
+        {
+          "func_name": "print",
+          "lineno": 53,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Saved JSON to:\", json_path)"
+        },
+        {
+          "func_name": "main",
+          "lineno": 57,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex05_sv1_batch_compare.py",
+      "total_evidences": 60,
+      "summary": {
+        "If": 7,
+        "Compare": 5,
+        "Call": 47,
+        "Raise": 1
+      },
+      "call_summary": {
+        "total_calls": 47,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 11,
+          "evidence": "func=Path(__file__).resolve, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 5,
+          "col_offset": 11,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "If",
+          "lineno": 6,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 6,
+          "col_offset": 3,
+          "evidence": "ops=NotIn | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 6,
+          "col_offset": 3,
+          "evidence": "func=str, *args=False, **kwargs=False | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 4,
+          "evidence": "func=sys.path.insert, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 23,
+          "evidence": "func=str, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 15,
+          "col_offset": 22,
+          "evidence": "func=set, *args=False, **kwargs=False | line: seen: set[Path] = set()"
+        },
+        {
+          "node_type": "If",
+          "lineno": 18,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if not p.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 18,
+          "col_offset": 15,
+          "evidence": "func=p.exists, *args=False, **kwargs=False | line: if not p.exists():"
+        },
+        {
+          "node_type": "Raise",
+          "lineno": 19,
+          "col_offset": 12,
+          "evidence": "exc=FileNotFoundError(f'Không tìm thấy đường dẫn: {p}') | line: raise FileNotFoundError(f\"Không tìm thấy đường dẫn: {p}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 19,
+          "col_offset": 18,
+          "evidence": "func=FileNotFoundError, *args=False, **kwargs=False | line: raise FileNotFoundError(f\"Không tìm thấy đường dẫn: {p}\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 20,
+          "col_offset": 8,
+          "evidence": "branch condition | line: if p.is_file() and p.suffix == \".py\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 20,
+          "col_offset": 11,
+          "evidence": "func=p.is_file, *args=False, **kwargs=False | line: if p.is_file() and p.suffix == \".py\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 20,
+          "col_offset": 27,
+          "evidence": "ops=Eq | line: if p.is_file() and p.suffix == \".py\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 21,
+          "col_offset": 23,
+          "evidence": "func=p.resolve, *args=False, **kwargs=False | line: resolved = p.resolve()"
+        },
+        {
+          "node_type": "If",
+          "lineno": 22,
+          "col_offset": 12,
+          "evidence": "branch condition | line: if resolved not in seen:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 22,
+          "col_offset": 15,
+          "evidence": "ops=NotIn | line: if resolved not in seen:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 23,
+          "col_offset": 16,
+          "evidence": "func=seen.add, *args=False, **kwargs=False | line: seen.add(resolved)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 24,
+          "col_offset": 16,
+          "evidence": "func=files.append, *args=False, **kwargs=False | line: files.append(p)"
+        },
+        {
+          "node_type": "If",
+          "lineno": 25,
+          "col_offset": 8,
+          "evidence": "branch condition | line: elif p.is_dir():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 25,
+          "col_offset": 13,
+          "evidence": "func=p.is_dir, *args=False, **kwargs=False | line: elif p.is_dir():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 26,
+          "col_offset": 25,
+          "evidence": "func=sorted, *args=False, **kwargs=False | line: for child in sorted(p.rglob(\"*.py\")):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 26,
+          "col_offset": 32,
+          "evidence": "func=p.rglob, *args=False, **kwargs=False | line: for child in sorted(p.rglob(\"*.py\")):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 27,
+          "col_offset": 27,
+          "evidence": "func=child.resolve, *args=False, **kwargs=False | line: resolved = child.resolve()"
+        },
+        {
+          "node_type": "If",
+          "lineno": 28,
+          "col_offset": 16,
+          "evidence": "branch condition | line: if resolved not in seen:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 28,
+          "col_offset": 19,
+          "evidence": "ops=NotIn | line: if resolved not in seen:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 29,
+          "col_offset": 20,
+          "evidence": "func=seen.add, *args=False, **kwargs=False | line: seen.add(resolved)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 30,
+          "col_offset": 20,
+          "evidence": "func=files.append, *args=False, **kwargs=False | line: files.append(child)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 36,
+          "col_offset": 15,
+          "evidence": "func=collect_py_files, *args=False, **kwargs=False | line: py_files = collect_py_files(paths)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 37,
+          "col_offset": 24,
+          "evidence": "func=build_report, *args=False, **kwargs=False | line: per_file_reports = [build_report(f) for f in py_files]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 48,
+          "col_offset": 40,
+          "evidence": "func=rep.get('summary', {}).get, *args=False, **kwargs=False | line: grand_summary[node_type] += rep.get(\"summary\", {}).get(node_type, 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 48,
+          "col_offset": 40,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: grand_summary[node_type] += rep.get(\"summary\", {}).get(node_type, 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 50,
+          "col_offset": 19,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 51,
+          "col_offset": 45,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: grand_call_summary[\"total_calls\"] += call_sum.get(\"total_calls\", 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 52,
+          "col_offset": 49,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: grand_call_summary[\"star_args_calls\"] += call_sum.get(\"star_args_calls\", 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 53,
+          "col_offset": 51,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: grand_call_summary[\"star_kwargs_calls\"] += call_sum.get(\"star_kwargs_calls\", 0)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 56,
+          "col_offset": 22,
+          "evidence": "func=len, *args=False, **kwargs=False | line: \"file_count\": len(per_file_reports),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 57,
+          "col_offset": 27,
+          "evidence": "func=sum, *args=False, **kwargs=False | line: \"total_evidences\": sum(rep[\"total_evidences\"] for rep in per_file_reports),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 65,
+          "col_offset": 16,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: raw_args = [Path(p) for p in sys.argv[1:]]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 66,
+          "col_offset": 41,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: targets = raw_args if raw_args else [Path(\"samplefiles\"), Path(\"src\")]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 66,
+          "col_offset": 62,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: targets = raw_args if raw_args else [Path(\"samplefiles\"), Path(\"src\")]"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 68,
+          "col_offset": 12,
+          "evidence": "func=build_batch_report, *args=False, **kwargs=False | line: batch = build_batch_report(targets)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 70,
+          "col_offset": 14,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: log_dir = Path(\"logs\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 71,
+          "col_offset": 4,
+          "evidence": "func=log_dir.mkdir, *args=False, **kwargs=False | line: log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 73,
+          "col_offset": 4,
+          "evidence": "func=out_path.write_text, *args=False, **kwargs=False | line: out_path.write_text("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 74,
+          "col_offset": 8,
+          "evidence": "func=json.dumps, *args=False, **kwargs=False | line: json.dumps(batch, indent=2, ensure_ascii=False),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 78,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"=== SV1 BATCH REPORT ({batch['file_count']} files) ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 79,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Grand summary:\", batch[\"grand_summary\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 80,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Grand call summary:\", batch[\"grand_call_summary\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 81,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Total evidences:\", batch[\"total_evidences\"])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 83,
+          "col_offset": 19,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 84,
+          "col_offset": 8,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 86,
+          "col_offset": 40,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: f\"{rep['summary']} | calls={call_sum.get('total_calls', 0)} \""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 87,
+          "col_offset": 22,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: f\"(*args={call_sum.get('star_args_calls', 0)}, \""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 88,
+          "col_offset": 24,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: f\"**kwargs={call_sum.get('star_kwargs_calls', 0)})\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 90,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Saved batch JSON to:\", out_path)"
+        },
+        {
+          "node_type": "If",
+          "lineno": 93,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 93,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 94,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "Path(__file__).resolve",
+          "lineno": 5,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 5,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "str",
+          "lineno": 6,
+          "col_offset": 3,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "func_name": "sys.path.insert",
+          "lineno": 7,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 7,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "set",
+          "lineno": 15,
+          "col_offset": 22,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "seen: set[Path] = set()"
+        },
+        {
+          "func_name": "p.exists",
+          "lineno": 18,
+          "col_offset": 15,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if not p.exists():"
+        },
+        {
+          "func_name": "FileNotFoundError",
+          "lineno": 19,
+          "col_offset": 18,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raise FileNotFoundError(f\"Không tìm thấy đường dẫn: {p}\")"
+        },
+        {
+          "func_name": "p.is_file",
+          "lineno": 20,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if p.is_file() and p.suffix == \".py\":"
+        },
+        {
+          "func_name": "p.resolve",
+          "lineno": 21,
+          "col_offset": 23,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "resolved = p.resolve()"
+        },
+        {
+          "func_name": "seen.add",
+          "lineno": 23,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "seen.add(resolved)"
+        },
+        {
+          "func_name": "files.append",
+          "lineno": 24,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "files.append(p)"
+        },
+        {
+          "func_name": "p.is_dir",
+          "lineno": 25,
+          "col_offset": 13,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "elif p.is_dir():"
+        },
+        {
+          "func_name": "sorted",
+          "lineno": 26,
+          "col_offset": 25,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for child in sorted(p.rglob(\"*.py\")):"
+        },
+        {
+          "func_name": "p.rglob",
+          "lineno": 26,
+          "col_offset": 32,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for child in sorted(p.rglob(\"*.py\")):"
+        },
+        {
+          "func_name": "child.resolve",
+          "lineno": 27,
+          "col_offset": 27,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "resolved = child.resolve()"
+        },
+        {
+          "func_name": "seen.add",
+          "lineno": 29,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "seen.add(resolved)"
+        },
+        {
+          "func_name": "files.append",
+          "lineno": 30,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "files.append(child)"
+        },
+        {
+          "func_name": "collect_py_files",
+          "lineno": 36,
+          "col_offset": 15,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "py_files = collect_py_files(paths)"
+        },
+        {
+          "func_name": "build_report",
+          "lineno": 37,
+          "col_offset": 24,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "per_file_reports = [build_report(f) for f in py_files]"
+        },
+        {
+          "func_name": "rep.get('summary', {}).get",
+          "lineno": 48,
+          "col_offset": 40,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "grand_summary[node_type] += rep.get(\"summary\", {}).get(node_type, 0)"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 48,
+          "col_offset": 40,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "grand_summary[node_type] += rep.get(\"summary\", {}).get(node_type, 0)"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 50,
+          "col_offset": 19,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 51,
+          "col_offset": 45,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "grand_call_summary[\"total_calls\"] += call_sum.get(\"total_calls\", 0)"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 52,
+          "col_offset": 49,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "grand_call_summary[\"star_args_calls\"] += call_sum.get(\"star_args_calls\", 0)"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 53,
+          "col_offset": 51,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "grand_call_summary[\"star_kwargs_calls\"] += call_sum.get(\"star_kwargs_calls\", 0)"
+        },
+        {
+          "func_name": "len",
+          "lineno": 56,
+          "col_offset": 22,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"file_count\": len(per_file_reports),"
+        },
+        {
+          "func_name": "sum",
+          "lineno": 57,
+          "col_offset": 27,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "\"total_evidences\": sum(rep[\"total_evidences\"] for rep in per_file_reports),"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 65,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "raw_args = [Path(p) for p in sys.argv[1:]]"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 66,
+          "col_offset": 41,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "targets = raw_args if raw_args else [Path(\"samplefiles\"), Path(\"src\")]"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 66,
+          "col_offset": 62,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "targets = raw_args if raw_args else [Path(\"samplefiles\"), Path(\"src\")]"
+        },
+        {
+          "func_name": "build_batch_report",
+          "lineno": 68,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "batch = build_batch_report(targets)"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 70,
+          "col_offset": 14,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir = Path(\"logs\")"
+        },
+        {
+          "func_name": "log_dir.mkdir",
+          "lineno": 71,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "log_dir.mkdir(exist_ok=True)"
+        },
+        {
+          "func_name": "out_path.write_text",
+          "lineno": 73,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "out_path.write_text("
+        },
+        {
+          "func_name": "json.dumps",
+          "lineno": 74,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 2,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "json.dumps(batch, indent=2, ensure_ascii=False),"
+        },
+        {
+          "func_name": "print",
+          "lineno": 78,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"=== SV1 BATCH REPORT ({batch['file_count']} files) ===\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 79,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Grand summary:\", batch[\"grand_summary\"])"
+        },
+        {
+          "func_name": "print",
+          "lineno": 80,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Grand call summary:\", batch[\"grand_call_summary\"])"
+        },
+        {
+          "func_name": "print",
+          "lineno": 81,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Total evidences:\", batch[\"total_evidences\"])"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 83,
+          "col_offset": 19,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "func_name": "print",
+          "lineno": 84,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print("
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 86,
+          "col_offset": 40,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"{rep['summary']} | calls={call_sum.get('total_calls', 0)} \""
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 87,
+          "col_offset": 22,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"(*args={call_sum.get('star_args_calls', 0)}, \""
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 88,
+          "col_offset": 24,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"**kwargs={call_sum.get('star_kwargs_calls', 0)})\""
+        },
+        {
+          "func_name": "print",
+          "lineno": 90,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(\"Saved batch JSON to:\", out_path)"
+        },
+        {
+          "func_name": "main",
+          "lineno": 94,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\ex06_sv1_query_filter.py",
+      "total_evidences": 75,
+      "summary": {
+        "If": 7,
+        "Compare": 3,
+        "Call": 65,
+        "Raise": 0
+      },
+      "call_summary": {
+        "total_calls": 65,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 11,
+          "evidence": "func=Path(__file__).resolve, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 11,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "node_type": "If",
+          "lineno": 8,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 8,
+          "col_offset": 3,
+          "evidence": "ops=NotIn | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 8,
+          "col_offset": 3,
+          "evidence": "func=str, *args=False, **kwargs=False | line: if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 9,
+          "col_offset": 4,
+          "evidence": "func=sys.path.insert, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 9,
+          "col_offset": 23,
+          "evidence": "func=str, *args=False, **kwargs=False | line: sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "node_type": "If",
+          "lineno": 15,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if report_path.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 15,
+          "col_offset": 7,
+          "evidence": "func=report_path.exists, *args=False, **kwargs=False | line: if report_path.exists():"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 16,
+          "col_offset": 15,
+          "evidence": "func=json.loads, *args=False, **kwargs=False | line: return json.loads(report_path.read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 16,
+          "col_offset": 26,
+          "evidence": "func=report_path.read_text, *args=False, **kwargs=False | line: return json.loads(report_path.read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 11,
+          "evidence": "func=build_batch_report, *args=False, **kwargs=False | line: return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 31,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 17,
+          "col_offset": 52,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 22,
+          "col_offset": 15,
+          "evidence": "func=batch.get, *args=False, **kwargs=False | line: for rep in batch.get(\"files\", []):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 23,
+          "col_offset": 18,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: summary = rep.get(\"summary\", {})"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 24,
+          "col_offset": 19,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 25,
+          "col_offset": 8,
+          "evidence": "func=rows.append, *args=False, **kwargs=False | line: rows.append("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 27,
+          "col_offset": 16,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: rep.get(\"source_file\", \"\"),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 28,
+          "col_offset": 16,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: rep.get(\"total_evidences\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 29,
+          "col_offset": 16,
+          "evidence": "func=summary.get, *args=False, **kwargs=False | line: summary.get(\"If\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 30,
+          "col_offset": 16,
+          "evidence": "func=summary.get, *args=False, **kwargs=False | line: summary.get(\"Compare\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 31,
+          "col_offset": 16,
+          "evidence": "func=summary.get, *args=False, **kwargs=False | line: summary.get(\"Call\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 32,
+          "col_offset": 16,
+          "evidence": "func=summary.get, *args=False, **kwargs=False | line: summary.get(\"Raise\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 33,
+          "col_offset": 16,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: call_sum.get(\"total_calls\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 34,
+          "col_offset": 16,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: call_sum.get(\"star_args_calls\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 35,
+          "col_offset": 16,
+          "evidence": "func=call_sum.get, *args=False, **kwargs=False | line: call_sum.get(\"star_kwargs_calls\", 0),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 39,
+          "col_offset": 4,
+          "evidence": "func=csv_path.parent.mkdir, *args=False, **kwargs=False | line: csv_path.parent.mkdir(exist_ok=True)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 40,
+          "col_offset": 9,
+          "evidence": "func=csv_path.open, *args=False, **kwargs=False | line: with csv_path.open(\"w\", newline=\"\", encoding=\"utf-8-sig\") as f:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 41,
+          "col_offset": 17,
+          "evidence": "func=csv.writer, *args=False, **kwargs=False | line: writer = csv.writer(f)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 42,
+          "col_offset": 8,
+          "evidence": "func=writer.writerow, *args=False, **kwargs=False | line: writer.writerow("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 55,
+          "col_offset": 8,
+          "evidence": "func=writer.writerows, *args=False, **kwargs=False | line: writer.writerows(rows)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 59,
+          "col_offset": 13,
+          "evidence": "func=argparse.ArgumentParser, *args=False, **kwargs=False | line: parser = argparse.ArgumentParser(description=\"Truy vấn và tổng hợp dữ liệu SV1\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 60,
+          "col_offset": 4,
+          "evidence": "func=parser.add_argument, *args=False, **kwargs=False | line: parser.add_argument("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 63,
+          "col_offset": 16,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: default=Path(\"logs/sv1_batch_report.json\"),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 66,
+          "col_offset": 4,
+          "evidence": "func=parser.add_argument, *args=False, **kwargs=False | line: parser.add_argument("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 72,
+          "col_offset": 4,
+          "evidence": "func=parser.add_argument, *args=False, **kwargs=False | line: parser.add_argument("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 77,
+          "col_offset": 4,
+          "evidence": "func=parser.add_argument, *args=False, **kwargs=False | line: parser.add_argument("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 80,
+          "col_offset": 16,
+          "evidence": "func=Path, *args=False, **kwargs=False | line: default=Path(\"logs/sv1_summary.csv\"),"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 83,
+          "col_offset": 11,
+          "evidence": "func=parser.parse_args, *args=False, **kwargs=False | line: args = parser.parse_args()"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 85,
+          "col_offset": 12,
+          "evidence": "func=load_or_build_batch, *args=False, **kwargs=False | line: batch = load_or_build_batch(args.report)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 86,
+          "col_offset": 4,
+          "evidence": "func=export_csv, *args=False, **kwargs=False | line: export_csv(batch, args.csv)"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 87,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"Đã xuất bảng tóm tắt CSV: {args.csv}\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 89,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if args.node_type:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 90,
+          "col_offset": 22,
+          "evidence": "func=args.node_type.strip, *args=False, **kwargs=False | line: target_type = args.node_type.strip()"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 92,
+          "col_offset": 19,
+          "evidence": "func=batch.get, *args=False, **kwargs=False | line: for rep in batch.get(\"files\", []):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 93,
+          "col_offset": 18,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: src = rep.get(\"source_file\", \"\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 94,
+          "col_offset": 22,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: for ev in rep.get(\"evidences\", []):"
+        },
+        {
+          "node_type": "If",
+          "lineno": 95,
+          "col_offset": 16,
+          "evidence": "branch condition | line: if ev.get(\"node_type\") == target_type:"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 95,
+          "col_offset": 19,
+          "evidence": "ops=Eq | line: if ev.get(\"node_type\") == target_type:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 95,
+          "col_offset": 19,
+          "evidence": "func=ev.get, *args=False, **kwargs=False | line: if ev.get(\"node_type\") == target_type:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 96,
+          "col_offset": 20,
+          "evidence": "func=matches.append, *args=False, **kwargs=False | line: matches.append((src, ev))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 97,
+          "col_offset": 8,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"\\n=== EVIDENCE LỌC THEO node_type='{target_type}' ({len(matches)} mục) ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 97,
+          "col_offset": 70,
+          "evidence": "func=len, *args=False, **kwargs=False | line: print(f\"\\n=== EVIDENCE LỌC THEO node_type='{target_type}' ({len(matches)} mục) ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 99,
+          "col_offset": 12,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 99,
+          "col_offset": 35,
+          "evidence": "func=ev.get, *args=False, **kwargs=False | line: print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 99,
+          "col_offset": 56,
+          "evidence": "func=ev.get, *args=False, **kwargs=False | line: print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "node_type": "If",
+          "lineno": 101,
+          "col_offset": 4,
+          "evidence": "branch condition | line: if args.variadic_only:"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 103,
+          "col_offset": 19,
+          "evidence": "func=batch.get, *args=False, **kwargs=False | line: for rep in batch.get(\"files\", []):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 104,
+          "col_offset": 18,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: src = rep.get(\"source_file\", \"\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 105,
+          "col_offset": 21,
+          "evidence": "func=rep.get, *args=False, **kwargs=False | line: for c in rep.get(\"call_inventory\", []):"
+        },
+        {
+          "node_type": "If",
+          "lineno": 106,
+          "col_offset": 16,
+          "evidence": "branch condition | line: if c.get(\"has_star_args\") or c.get(\"has_star_kwargs\"):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 106,
+          "col_offset": 19,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: if c.get(\"has_star_args\") or c.get(\"has_star_kwargs\"):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 106,
+          "col_offset": 45,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: if c.get(\"has_star_args\") or c.get(\"has_star_kwargs\"):"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 107,
+          "col_offset": 20,
+          "evidence": "func=var_calls.append, *args=False, **kwargs=False | line: var_calls.append((src, c))"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 108,
+          "col_offset": 8,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(f\"\\n=== CALL CÓ *args / **kwargs ({len(var_calls)} lời gọi) ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 108,
+          "col_offset": 50,
+          "evidence": "func=len, *args=False, **kwargs=False | line: print(f\"\\n=== CALL CÓ *args / **kwargs ({len(var_calls)} lời gọi) ===\")"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 110,
+          "col_offset": 12,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print("
+        },
+        {
+          "node_type": "Call",
+          "lineno": 111,
+          "col_offset": 33,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: f\"- {src} [line {c.get('lineno')}]: {c.get('func_name')} \""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 111,
+          "col_offset": 53,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: f\"- {src} [line {c.get('lineno')}]: {c.get('func_name')} \""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 112,
+          "col_offset": 26,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: f\"(*args={c.get('has_star_args')}, **kwargs={c.get('has_star_kwargs')})\""
+        },
+        {
+          "node_type": "Call",
+          "lineno": 112,
+          "col_offset": 61,
+          "evidence": "func=c.get, *args=False, **kwargs=False | line: f\"(*args={c.get('has_star_args')}, **kwargs={c.get('has_star_kwargs')})\""
+        },
+        {
+          "node_type": "If",
+          "lineno": 116,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 116,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 117,
+          "col_offset": 4,
+          "evidence": "func=main, *args=False, **kwargs=False | line: main()"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "Path(__file__).resolve",
+          "lineno": 7,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 7,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "ROOT_DIR = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "func_name": "str",
+          "lineno": 8,
+          "col_offset": 3,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if str(ROOT_DIR) not in sys.path:"
+        },
+        {
+          "func_name": "sys.path.insert",
+          "lineno": 9,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "str",
+          "lineno": 9,
+          "col_offset": 23,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "sys.path.insert(0, str(ROOT_DIR))"
+        },
+        {
+          "func_name": "report_path.exists",
+          "lineno": 15,
+          "col_offset": 7,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if report_path.exists():"
+        },
+        {
+          "func_name": "json.loads",
+          "lineno": 16,
+          "col_offset": 15,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return json.loads(report_path.read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "func_name": "report_path.read_text",
+          "lineno": 16,
+          "col_offset": 26,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return json.loads(report_path.read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "func_name": "build_batch_report",
+          "lineno": 17,
+          "col_offset": 11,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 17,
+          "col_offset": 31,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "func_name": "Path",
+          "lineno": 17,
+          "col_offset": 52,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "return build_batch_report([Path(\"samplefiles\"), Path(\"src\")])"
+        },
+        {
+          "func_name": "batch.get",
+          "lineno": 22,
+          "col_offset": 15,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for rep in batch.get(\"files\", []):"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 23,
+          "col_offset": 18,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "summary = rep.get(\"summary\", {})"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 24,
+          "col_offset": 19,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum = rep.get(\"call_summary\", {})"
+        },
+        {
+          "func_name": "rows.append",
+          "lineno": 25,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rows.append("
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 27,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rep.get(\"source_file\", \"\"),"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 28,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "rep.get(\"total_evidences\", 0),"
+        },
+        {
+          "func_name": "summary.get",
+          "lineno": 29,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "summary.get(\"If\", 0),"
+        },
+        {
+          "func_name": "summary.get",
+          "lineno": 30,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "summary.get(\"Compare\", 0),"
+        },
+        {
+          "func_name": "summary.get",
+          "lineno": 31,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "summary.get(\"Call\", 0),"
+        },
+        {
+          "func_name": "summary.get",
+          "lineno": 32,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "summary.get(\"Raise\", 0),"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 33,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum.get(\"total_calls\", 0),"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 34,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum.get(\"star_args_calls\", 0),"
+        },
+        {
+          "func_name": "call_sum.get",
+          "lineno": 35,
+          "col_offset": 16,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "call_sum.get(\"star_kwargs_calls\", 0),"
+        },
+        {
+          "func_name": "csv_path.parent.mkdir",
+          "lineno": 39,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "csv_path.parent.mkdir(exist_ok=True)"
+        },
+        {
+          "func_name": "csv_path.open",
+          "lineno": 40,
+          "col_offset": 9,
+          "positional_count": 1,
+          "keyword_count": 2,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "with csv_path.open(\"w\", newline=\"\", encoding=\"utf-8-sig\") as f:"
+        },
+        {
+          "func_name": "csv.writer",
+          "lineno": 41,
+          "col_offset": 17,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "writer = csv.writer(f)"
+        },
+        {
+          "func_name": "writer.writerow",
+          "lineno": 42,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "writer.writerow("
+        },
+        {
+          "func_name": "writer.writerows",
+          "lineno": 55,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "writer.writerows(rows)"
+        },
+        {
+          "func_name": "argparse.ArgumentParser",
+          "lineno": 59,
+          "col_offset": 13,
+          "positional_count": 0,
+          "keyword_count": 1,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "parser = argparse.ArgumentParser(description=\"Truy vấn và tổng hợp dữ liệu SV1\")"
+        },
+        {
+          "func_name": "parser.add_argument",
+          "lineno": 60,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 3,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "parser.add_argument("
+        },
+        {
+          "func_name": "Path",
+          "lineno": 63,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "default=Path(\"logs/sv1_batch_report.json\"),"
+        },
+        {
+          "func_name": "parser.add_argument",
+          "lineno": 66,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 3,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "parser.add_argument("
+        },
+        {
+          "func_name": "parser.add_argument",
+          "lineno": 72,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 2,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "parser.add_argument("
+        },
+        {
+          "func_name": "parser.add_argument",
+          "lineno": 77,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 3,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "parser.add_argument("
+        },
+        {
+          "func_name": "Path",
+          "lineno": 80,
+          "col_offset": 16,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "default=Path(\"logs/sv1_summary.csv\"),"
+        },
+        {
+          "func_name": "parser.parse_args",
+          "lineno": 83,
+          "col_offset": 11,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "args = parser.parse_args()"
+        },
+        {
+          "func_name": "load_or_build_batch",
+          "lineno": 85,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "batch = load_or_build_batch(args.report)"
+        },
+        {
+          "func_name": "export_csv",
+          "lineno": 86,
+          "col_offset": 4,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "export_csv(batch, args.csv)"
+        },
+        {
+          "func_name": "print",
+          "lineno": 87,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"Đã xuất bảng tóm tắt CSV: {args.csv}\")"
+        },
+        {
+          "func_name": "args.node_type.strip",
+          "lineno": 90,
+          "col_offset": 22,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "target_type = args.node_type.strip()"
+        },
+        {
+          "func_name": "batch.get",
+          "lineno": 92,
+          "col_offset": 19,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for rep in batch.get(\"files\", []):"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 93,
+          "col_offset": 18,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "src = rep.get(\"source_file\", \"\")"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 94,
+          "col_offset": 22,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for ev in rep.get(\"evidences\", []):"
+        },
+        {
+          "func_name": "ev.get",
+          "lineno": 95,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if ev.get(\"node_type\") == target_type:"
+        },
+        {
+          "func_name": "matches.append",
+          "lineno": 96,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "matches.append((src, ev))"
+        },
+        {
+          "func_name": "print",
+          "lineno": 97,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"\\n=== EVIDENCE LỌC THEO node_type='{target_type}' ({len(matches)} mục) ===\")"
+        },
+        {
+          "func_name": "len",
+          "lineno": 97,
+          "col_offset": 70,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"\\n=== EVIDENCE LỌC THEO node_type='{target_type}' ({len(matches)} mục) ===\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 99,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "func_name": "ev.get",
+          "lineno": 99,
+          "col_offset": 35,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "func_name": "ev.get",
+          "lineno": 99,
+          "col_offset": 56,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"- {src} [line {ev.get('lineno')}]: {ev.get('evidence')}\")"
+        },
+        {
+          "func_name": "batch.get",
+          "lineno": 103,
+          "col_offset": 19,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for rep in batch.get(\"files\", []):"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 104,
+          "col_offset": 18,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "src = rep.get(\"source_file\", \"\")"
+        },
+        {
+          "func_name": "rep.get",
+          "lineno": 105,
+          "col_offset": 21,
+          "positional_count": 2,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "for c in rep.get(\"call_inventory\", []):"
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 106,
+          "col_offset": 19,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if c.get(\"has_star_args\") or c.get(\"has_star_kwargs\"):"
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 106,
+          "col_offset": 45,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "if c.get(\"has_star_args\") or c.get(\"has_star_kwargs\"):"
+        },
+        {
+          "func_name": "var_calls.append",
+          "lineno": 107,
+          "col_offset": 20,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "var_calls.append((src, c))"
+        },
+        {
+          "func_name": "print",
+          "lineno": 108,
+          "col_offset": 8,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"\\n=== CALL CÓ *args / **kwargs ({len(var_calls)} lời gọi) ===\")"
+        },
+        {
+          "func_name": "len",
+          "lineno": 108,
+          "col_offset": 50,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(f\"\\n=== CALL CÓ *args / **kwargs ({len(var_calls)} lời gọi) ===\")"
+        },
+        {
+          "func_name": "print",
+          "lineno": 110,
+          "col_offset": 12,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print("
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 111,
+          "col_offset": 33,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"- {src} [line {c.get('lineno')}]: {c.get('func_name')} \""
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 111,
+          "col_offset": 53,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"- {src} [line {c.get('lineno')}]: {c.get('func_name')} \""
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 112,
+          "col_offset": 26,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"(*args={c.get('has_star_args')}, **kwargs={c.get('has_star_kwargs')})\""
+        },
+        {
+          "func_name": "c.get",
+          "lineno": 112,
+          "col_offset": 61,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "f\"(*args={c.get('has_star_args')}, **kwargs={c.get('has_star_kwargs')})\""
+        },
+        {
+          "func_name": "main",
+          "lineno": 117,
+          "col_offset": 4,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "main()"
+        }
+      ]
+    },
+    {
+      "source_file": "src\\hello.py",
+      "total_evidences": 4,
+      "summary": {
+        "If": 1,
+        "Compare": 1,
+        "Call": 2,
+        "Raise": 0
+      },
+      "call_summary": {
+        "total_calls": 2,
+        "star_args_calls": 0,
+        "star_kwargs_calls": 0
+      },
+      "evidences": [
+        {
+          "node_type": "If",
+          "lineno": 6,
+          "col_offset": 0,
+          "evidence": "branch condition | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Compare",
+          "lineno": 6,
+          "col_offset": 3,
+          "evidence": "ops=Eq | line: if __name__ == \"__main__\":"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 4,
+          "evidence": "func=print, *args=False, **kwargs=False | line: print(one_plus_one())"
+        },
+        {
+          "node_type": "Call",
+          "lineno": 7,
+          "col_offset": 10,
+          "evidence": "func=one_plus_one, *args=False, **kwargs=False | line: print(one_plus_one())"
+        }
+      ],
+      "call_inventory": [
+        {
+          "func_name": "print",
+          "lineno": 7,
+          "col_offset": 4,
+          "positional_count": 1,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(one_plus_one())"
+        },
+        {
+          "func_name": "one_plus_one",
+          "lineno": 7,
+          "col_offset": 10,
+          "positional_count": 0,
+          "keyword_count": 0,
+          "has_star_args": false,
+          "has_star_kwargs": false,
+          "snippet": "print(one_plus_one())"
+        }
+      ]
+    }
+  ]
+}

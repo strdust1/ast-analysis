@@ -1,0 +1,113 @@
+{
+  "source_file": "samplefiles\\sample_sv1.py",
+  "total_evidences": 9,
+  "summary": {
+    "If": 2,
+    "Compare": 2,
+    "Call": 4,
+    "Raise": 1
+  },
+  "call_summary": {
+    "total_calls": 4,
+    "star_args_calls": 0,
+    "star_kwargs_calls": 0
+  },
+  "evidences": [
+    {
+      "node_type": "If",
+      "lineno": 2,
+      "col_offset": 4,
+      "evidence": "branch condition | line: if age < 0:"
+    },
+    {
+      "node_type": "Compare",
+      "lineno": 2,
+      "col_offset": 7,
+      "evidence": "ops=Lt | line: if age < 0:"
+    },
+    {
+      "node_type": "Raise",
+      "lineno": 3,
+      "col_offset": 8,
+      "evidence": "exc=ValueError('Độ tuổi nhập k hợp lệ') | line: raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+    },
+    {
+      "node_type": "Call",
+      "lineno": 3,
+      "col_offset": 14,
+      "evidence": "func=ValueError, *args=False, **kwargs=False | line: raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+    },
+    {
+      "node_type": "If",
+      "lineno": 4,
+      "col_offset": 4,
+      "evidence": "branch condition | line: if age >= 18:"
+    },
+    {
+      "node_type": "Compare",
+      "lineno": 4,
+      "col_offset": 7,
+      "evidence": "ops=GtE | line: if age >= 18:"
+    },
+    {
+      "node_type": "Call",
+      "lineno": 5,
+      "col_offset": 8,
+      "evidence": "func=print, *args=False, **kwargs=False | line: print(\"Ok\")"
+    },
+    {
+      "node_type": "Call",
+      "lineno": 7,
+      "col_offset": 9,
+      "evidence": "func=validate_age, *args=False, **kwargs=False | line: result = validate_age(20)"
+    },
+    {
+      "node_type": "Call",
+      "lineno": 8,
+      "col_offset": 0,
+      "evidence": "func=print, *args=False, **kwargs=False | line: print(result)"
+    }
+  ],
+  "call_inventory": [
+    {
+      "func_name": "ValueError",
+      "lineno": 3,
+      "col_offset": 14,
+      "positional_count": 1,
+      "keyword_count": 0,
+      "has_star_args": false,
+      "has_star_kwargs": false,
+      "snippet": "raise ValueError(\"Độ tuổi nhập k hợp lệ\")"
+    },
+    {
+      "func_name": "print",
+      "lineno": 5,
+      "col_offset": 8,
+      "positional_count": 1,
+      "keyword_count": 0,
+      "has_star_args": false,
+      "has_star_kwargs": false,
+      "snippet": "print(\"Ok\")"
+    },
+    {
+      "func_name": "validate_age",
+      "lineno": 7,
+      "col_offset": 9,
+      "positional_count": 1,
+      "keyword_count": 0,
+      "has_star_args": false,
+      "has_star_kwargs": false,
+      "snippet": "result = validate_age(20)"
+    },
+    {
+      "func_name": "print",
+      "lineno": 8,
+      "col_offset": 0,
+      "positional_count": 1,
+      "keyword_count": 0,
+      "has_star_args": false,
+      "has_star_kwargs": false,
+      "snippet": "print(result)"
+    }
+  ]
+}
