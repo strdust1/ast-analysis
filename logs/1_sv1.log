@@ -1,0 +1,221 @@
+# cách kiểm tra xem 1_sv1_evidence_pipeline có đang chạy hay không
+
+1. Khởi động 1 file sample bất kì trên poweshell, ví dụ như:
+
+python src\1_sv1_evidence_pipeline.py samplefiles\sample_sv1.py
+
+Kết quả sẽ hiển thị như thế này: 
+
+[
+  {
+    "candidate_id": "sv1_if_f8dac677c1e5",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 2,
+      "col_offset": 4,
+      "end_lineno": 3,
+      "end_col_offset": 60,
+      "node_type": "If"
+    },
+    "evidence": "if age < 0:\n        raise ValueError(\"Độ tuổi nhập k hợp lệ\")",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "has_orelse": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_compare_b2fdf9942ed0",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 2,
+      "col_offset": 7,
+      "end_lineno": 2,
+      "end_col_offset": 14,
+      "node_type": "Compare"
+    },
+    "evidence": "age < 0",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "ops": [
+        "Lt"
+      ]
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_raise_6f6f8f570994",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 3,
+      "col_offset": 8,
+      "end_lineno": 3,
+      "end_col_offset": 60,
+      "node_type": "Raise"
+    },
+    "evidence": "raise ValueError(\"Độ tuổi nhập k hợp lệ\")",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "exc_node_type": "Call",
+      "has_cause": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_call_72b54ef9800a",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 3,
+      "col_offset": 14,
+      "end_lineno": 3,
+      "end_col_offset": 60,
+      "node_type": "Call"
+    },
+    "evidence": "ValueError(\"Độ tuổi nhập k hợp lệ\")",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "func_name": "ValueError",
+      "has_star_args": false,
+      "has_star_kwargs": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_if_03c17f2cd40c",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 4,
+      "col_offset": 4,
+      "end_lineno": 5,
+      "end_col_offset": 19,
+      "node_type": "If"
+    },
+    "evidence": "if age >= 18:\n        print(\"Ok\")",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "has_orelse": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_compare_0aaba7766991",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 4,
+      "col_offset": 7,
+      "end_lineno": 4,
+      "end_col_offset": 16,
+      "node_type": "Compare"
+    },
+    "evidence": "age >= 18",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "ops": [
+        "GtE"
+      ]
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_call_c93ba6fbb213",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 5,
+      "col_offset": 8,
+      "end_lineno": 5,
+      "end_col_offset": 19,
+      "node_type": "Call"
+    },
+    "evidence": "print(\"Ok\")",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>.validate_age",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "func_name": "print",
+      "has_star_args": false,
+      "has_star_kwargs": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_call_a60ac5dbb13b",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 7,
+      "col_offset": 9,
+      "end_lineno": 7,
+      "end_col_offset": 25,
+      "node_type": "Call"
+    },
+    "evidence": "validate_age(20)",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "func_name": "validate_age",
+      "has_star_args": false,
+      "has_star_kwargs": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  },
+  {
+    "candidate_id": "sv1_call_09dac53868c0",
+    "source_anchor": {
+      "file_path": "samplefiles\\sample_sv1.py",
+      "lineno": 8,
+      "col_offset": 0,
+      "end_lineno": 8,
+      "end_col_offset": 13,
+      "node_type": "Call"
+    },
+    "evidence": "print(result)",
+    "provenance": {
+      "detector": "sv1_ast_detector_v1",
+      "track": "SV1",
+      "analysis_mode": "static_ast_only",
+      "scope": "<module>",
+      "cat_mapping_policy": "manual_pi_approval_required",
+      "func_name": "print",
+      "has_star_args": false,
+      "has_star_kwargs": false
+    },
+    "review_status": "pending_pi_review",
+    "mapped_cat": null
+  }
+]
