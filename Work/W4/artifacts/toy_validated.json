@@ -1,0 +1,35 @@
+[
+  {
+    "id": "obj_sv1_001",
+    "src": {
+      "file_path": "samplefiles/sample_sv1.py",
+      "lineno": 10,
+      "col_offset": 4,
+      "end_lineno": 10,
+      "end_col_offset": 28,
+      "node_type": "If"
+    },
+    "cat": null,
+    "E": "if x != 0: raise ValueError()",
+    "S": "<module>.check",
+    "A": {
+      "policy": "manual_pi_approval_required"
+    },
+    "Q": {
+      "confidence": "static_ast_only"
+    },
+    "alpha": null,
+    "status": "pending_pi_review",
+    "key": "sv1:if:sample_sv1.py:10:4",
+    "provenance": {
+      "repo": "ast-analysis",
+      "commit": "HEAD",
+      "file": "samplefiles/sample_sv1.py",
+      "tool": "1_sv1_evidence_pipeline.py",
+      "config": "scaffold_w04",
+      "input": "missing_toy_json_scaffold",
+      "output": "Work/W4/artifacts/toy_validated.json",
+      "log": "Work/W4/artifacts/gate_a.log"
+    }
+  }
+]
